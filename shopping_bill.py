@@ -41,7 +41,7 @@ if product_price > 0 and quantity > 0:
     print("--------------------------------")
     print("Final Amount:", final_amount)
     print("================================")
-    print("Thank you for shopping!")
+    print("Thank you for shopping")
     print("================================")
 else:
     print("Invalid price or quantity")
